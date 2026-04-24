@@ -1,0 +1,9 @@
+.DS_Store
+*.pyc
+build/
+.cache/
+.vscode/
+*.egg-info/
+uv.lock
+dist/
+lib/
